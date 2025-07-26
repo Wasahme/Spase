@@ -1,0 +1,52 @@
+{
+  "name": "space-social-app",
+  "version": "1.0.0",
+  "description": "تطبيق شبكة اجتماعية متقدم يتفوق على فيسبوك",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd client && npm run build",
+    "build:server": "cd server && npm run build",
+    "build:android": "cd client && npm run build:android",
+    "test": "npm run test:client && npm run test:server",
+    "test:client": "cd client && npm test",
+    "test:server": "cd server && npm test",
+    "lint": "npm run lint:client && npm run lint:server",
+    "lint:client": "cd client && npm run lint",
+    "lint:server": "cd server && npm run lint",
+    "security-audit": "npm audit && cd client && npm audit && cd ../server && npm audit",
+    "deploy": "npm run build && npm run deploy:production",
+    "start": "cd server && npm start",
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "keywords": [
+    "social-network",
+    "react",
+    "nodejs",
+    "mongodb",
+    "progressive-web-app",
+    "real-time",
+    "ai-powered"
+  ],
+  "author": "Space Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "cross-env": "^7.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/space-team/space-social-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/space-team/space-social-app/issues"
+  },
+  "homepage": "https://space-social.app"
+}

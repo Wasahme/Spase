@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="steps_channel_name">عداد الخطوات</string>
+	<string name="steps_notification_text">عدد الخطوات اليوم: %1$d</string>
+</resources>

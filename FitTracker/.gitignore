@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+captures/
+local.properties
+
+# Logs
+*.log
+
+# Keystore files
+*.jks
+*.keystore
+
+# Generated
+/.gradle/
+/.kotlin/
+/app/release/
+
+# Others
+.DS_Store

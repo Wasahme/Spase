@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitTracker</string>
+    
+    <!-- التنقل -->
+    <string name="nav_dashboard">لوحة التحكم</string>
+    <string name="nav_steps">الخطوات</string>
+    <string name="nav_exercises">التمارين</string>
+    <string name="nav_nutrition">التغذية</string>
+    <string name="nav_profile">الملف الشخصي</string>
+    
+    <!-- لوحة التحكم -->
+    <string name="dashboard_title">مرحباً بك في FitTracker</string>
+    <string name="dashboard_today_steps">خطوات اليوم</string>
+    <string name="dashboard_goal">الهدف</string>
+    <string name="dashboard_calories">السعرات الحرارية</string>
+    <string name="dashboard_distance">المسافة (كم)</string>
+    <string name="dashboard_weekly_progress">التقدم الأسبوعي</string>
+    <string name="dashboard_monthly_progress">التقدم الشهري</string>
+    
+    <!-- عداد الخطوات -->
+    <string name="steps_title">عداد الخطوات</string>
+    <string name="steps_current">الخطوات الحالية</string>
+    <string name="steps_daily_goal">الهدف اليومي</string>
+    <string name="steps_weekly_average">المتوسط الأسبوعي</string>
+    <string name="steps_start_tracking">بدء التتبع</string>
+    <string name="steps_stop_tracking">إيقاف التتبع</string>
+    <string name="steps_permission_required">مطلوب إذن لتتبع النشاط</string>
+    <string name="steps_permission_granted">تم منح الإذن بنجاح</string>
+    
+    <!-- التمارين -->
+    <string name="exercises_title">التمارين</string>
+    <string name="exercises_categories">فئات التمارين</string>
+    <string name="exercises_cardio">كارديو</string>
+    <string name="exercises_strength">قوة</string>
+    <string name="exercises_flexibility">مرونة</string>
+    <string name="exercises_crossfit">كروسفت</string>
+    <string name="exercises_yoga">يوغا</string>
+    <string name="exercises_add_workout">إضافة تمرين</string>
+    <string name="exercises_workout_history">سجل التمارين</string>
+    <string name="exercises_timer">مؤقت التمرين</string>
+    <string name="exercises_sets">المجموعات</string>
+    <string name="exercises_reps">التكرارات</string>
+    <string name="exercises_weight">الوزن (كجم)</string>
+    <string name="exercises_duration">المدة (دقيقة)</string>
+    
+    <!-- التغذية -->
+    <string name="nutrition_title">التغذية</string>
+    <string name="nutrition_calories">السعرات الحرارية</string>
+    <string name="nutrition_proteins">البروتينات</string>
+    <string name="nutrition_carbs">الكربوهيدرات</string>
+    <string name="nutrition_fats">الدهون</string>
+    <string name="nutrition_water">الماء</string>
+    <string name="nutrition_add_food">إضافة طعام</string>
+    <string name="nutrition_scan_barcode">مسح الباركود</string>
+    <string name="nutrition_food_diary">مذكرة الطعام</string>
+    <string name="nutrition_meal_plans">خطط الوجبات</string>
+    <string name="nutrition_breakfast">الإفطار</string>
+    <string name="nutrition_lunch">الغداء</string>
+    <string name="nutrition_dinner">العشاء</string>
+    <string name="nutrition_snacks">الوجبات الخفيفة</string>
+    
+    <!-- الملف الشخصي -->
+    <string name="profile_title">الملف الشخصي</string>
+    <string name="profile_personal_info">المعلومات الشخصية</string>
+    <string name="profile_name">الاسم</string>
+    <string name="profile_age">العمر</string>
+    <string name="profile_weight">الوزن (كجم)</string>
+    <string name="profile_height">الطول (سم)</string>
+    <string name="profile_gender">الجنس</string>
+    <string name="profile_male">ذكر</string>
+    <string name="profile_female">أنثى</string>
+    <string name="profile_activity_level">مستوى النشاط</string>
+    <string name="profile_goals">الأهداف</string>
+    <string name="profile_settings">الإعدادات</string>
+    <string name="profile_notifications">الإشعارات</string>
+    <string name="profile_privacy">الخصوصية</string>
+    <string name="profile_about">حول التطبيق</string>
+    
+    <!-- الإعدادات -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_notifications">الإشعارات</string>
+    <string name="settings_step_reminders">تذكيرات الخطوات</string>
+    <string name="settings_workout_reminders">تذكيرات التمارين</string>
+    <string name="settings_water_reminders">تذكيرات الماء</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_light">فاتح</string>
+    <string name="settings_dark">داكن</string>
+    <string name="settings_system">حسب النظام</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_arabic">العربية</string>
+    <string name="settings_english">الإنجليزية</string>
+    
+    <!-- الأزرار -->
+    <string name="btn_save">حفظ</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_delete">حذف</string>
+    <string name="btn_edit">تعديل</string>
+    <string name="btn_add">إضافة</string>
+    <string name="btn_start">بدء</string>
+    <string name="btn_stop">إيقاف</string>
+    <string name="btn_pause">إيقاف مؤقت</string>
+    <string name="btn_resume">استئناف</string>
+    <string name="btn_share">مشاركة</string>
+    <string name="btn_export">تصدير</string>
+    <string name="btn_import">استيراد</string>
+    
+    <!-- الرسائل -->
+    <string name="msg_success">تم بنجاح</string>
+    <string name="msg_error">حدث خطأ</string>
+    <string name="msg_loading">جاري التحميل...</string>
+    <string name="msg_no_data">لا توجد بيانات</string>
+    <string name="msg_permission_denied">تم رفض الإذن</string>
+    <string name="msg_network_error">خطأ في الاتصال</string>
+    <string name="msg_data_saved">تم حفظ البيانات</string>
+    <string name="msg_data_deleted">تم حذف البيانات</string>
+    
+    <!-- الإشعارات -->
+    <string name="notification_step_title">FitTracker - عداد الخطوات</string>
+    <string name="notification_step_content">جاري تتبع خطواتك</string>
+    <string name="notification_workout_title">وقت التمرين</string>
+    <string name="notification_workout_content">حان وقت التمرين اليومي</string>
+    <string name="notification_water_title">تذكير الماء</string>
+    <string name="notification_water_content">لا تنس شرب الماء</string>
+    <string name="notification_goal_achieved">مبروك! لقد حققت هدفك</string>
+    
+    <!-- الأخطاء -->
+    <string name="error_network">خطأ في الاتصال بالشبكة</string>
+    <string name="error_database">خطأ في قاعدة البيانات</string>
+    <string name="error_permission">خطأ في الصلاحيات</string>
+    <string name="error_camera">خطأ في الكاميرا</string>
+    <string name="error_sensor">خطأ في المستشعر</string>
+    <string name="error_location">خطأ في تحديد الموقع</string>
+    
+    <!-- الوحدات -->
+    <string name="unit_steps">خطوة</string>
+    <string name="unit_steps_plural">خطوات</string>
+    <string name="unit_calories">سعرة حرارية</string>
+    <string name="unit_calories_plural">سعرات حرارية</string>
+    <string name="unit_kilometers">كيلومتر</string>
+    <string name="unit_kilometers_plural">كيلومترات</string>
+    <string name="unit_meters">متر</string>
+    <string name="unit_meters_plural">أمتار</string>
+    <string name="unit_grams">جرام</string>
+    <string name="unit_grams_plural">جرامات</string>
+    <string name="unit_milliliters">ملليلتر</string>
+    <string name="unit_milliliters_plural">ملليلترات</string>
+    <string name="unit_minutes">دقيقة</string>
+    <string name="unit_minutes_plural">دقائق</string>
+    <string name="unit_hours">ساعة</string>
+    <string name="unit_hours_plural">ساعات</string>
+    
+    <!-- التواريخ -->
+    <string name="date_today">اليوم</string>
+    <string name="date_yesterday">أمس</string>
+    <string name="date_this_week">هذا الأسبوع</string>
+    <string name="date_this_month">هذا الشهر</string>
+    <string name="date_this_year">هذا العام</string>
+    
+    <!-- الأيام -->
+    <string name="day_sunday">الأحد</string>
+    <string name="day_monday">الاثنين</string>
+    <string name="day_tuesday">الثلاثاء</string>
+    <string name="day_wednesday">الأربعاء</string>
+    <string name="day_thursday">الخميس</string>
+    <string name="day_friday">الجمعة</string>
+    <string name="day_saturday">السبت</string>
+    
+    <!-- الشهور -->
+    <string name="month_january">يناير</string>
+    <string name="month_february">فبراير</string>
+    <string name="month_march">مارس</string>
+    <string name="month_april">أبريل</string>
+    <string name="month_may">مايو</string>
+    <string name="month_june">يونيو</string>
+    <string name="month_july">يوليو</string>
+    <string name="month_august">أغسطس</string>
+    <string name="month_september">سبتمبر</string>
+    <string name="month_october">أكتوبر</string>
+    <string name="month_november">نوفمبر</string>
+    <string name="month_december">ديسمبر</string>
+    
+</resources>
